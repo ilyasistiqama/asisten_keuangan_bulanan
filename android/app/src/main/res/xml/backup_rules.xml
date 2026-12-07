@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android Auto Backup (Android 6–11). No include/exclude rules means all app
+     data (including the drift database) is backed up to the user's Google
+     account; cache and no_backup folders never are. -->
+<full-backup-content />
