@@ -1,5 +1,5 @@
 name: asisten_keuangan_bulanan
-description: "A new Flutter project."
+description: "Offline Android envelope-budgeting app for monthly finances: budget envelopes, payday wizard, spending pace tracking and reports."
 publish_to: 'none'
 version: 0.1.0+2
 
